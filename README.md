@@ -18,3 +18,9 @@ So far my team is small - just 1 person, but I'm willing to work with you!
 
 ## Setup & Requirements
 This project requires a computer and internet. 
+
+&gt; \[!NOTE\]
+
+&gt; This is important information.
+
+&gt; It stays inside the note block.
