@@ -6,7 +6,8 @@ For a Mozilla intro to GitHub https://joeyklee.github.io/friendly-github-intro/g
 Updated in Mig at 18:48  and re-updated now
 
 # Friendly Collaboration Party 
-COMMENT
+
+COMMENTS skldlfkjlsdjlfj  
 This repository is for planning a party to learn GitHub and more!
 
 ## About
