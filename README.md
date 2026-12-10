@@ -1,7 +1,7 @@
 # Mozilla-GitHub-Essentials TEST!!!!!!!!!!!!!
 For a Mozilla intro to GitHub https://joeyklee.github.io/friendly-github-intro/guides/github-essentials/
 # Friendly Collaboration Party 
-
+COMMENT
 This repository is for planning a party to learn GitHub and more!
 
 ## About
